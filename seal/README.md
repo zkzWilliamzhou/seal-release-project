@@ -104,7 +104,6 @@ Digests in a bundle detect modification. They do not prove who produced the bund
 - No automatic discovery of probe inputs. You declare probes.
 - No deterministic replay of networked programs.
 - No cryptographic signing or nonrepudiation.
-- No claim about GitHub star counts. Adoption sits outside the codebase. `docs/06_launch_scorecard.md` holds the checkable release criteria instead.
 
 ## Prior art
 
